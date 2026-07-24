@@ -15,10 +15,3 @@ curl -fsSL https://raw.githubusercontent.com/6D7377/debian13-proot/main/install.
 ```bash
 ./start-debian.sh
 ```
-
-## Features
-
-- Debian 13
-- PRoot (no root required)
-- One-command installer
-- Automatic cleanup after installation
